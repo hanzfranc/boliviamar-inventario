@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BOLIVIAMAR | Inventario de juguetes</title>
+  <meta name="description" content="Sistema de inventario de juguetes BOLIVIAMAR">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/demo.css">
+  <link rel="stylesheet" href="assets/css/redesign.css">
+  <link rel="stylesheet" href="assets/css/section-guide.css">
+  <link rel="stylesheet" href="assets/css/landing-upgrade.css">
+  <link rel="stylesheet" href="assets/css/back-navigation.css">
+</head>
+<body class="top-menu-layout">
+  <header class="main-sidebar top-menubar" id="main-sidebar">
+    <div class="top-menu-inner">
+      <div class="top-menu-left">
+        <button class="boli-back" type="button" aria-label="Volver a la página anterior" title="Volver atrás"><i class="bi bi-arrow-left"></i></button>
+        <a class="sidebar-brand" href="#inicio">
+          <div class="animated-logo" aria-label="Emblema animado BOLIVIAMAR">
+            <span class="logo-toy">🧸</span>
+            <span class="logo-box">📦</span>
+            <span class="logo-star">✦</span>
+          </div>
+          <span class="brand-text">
+            <strong>BOLIVIAMAR</strong>
+            <small>S.R.L. · Inventario de juguetes</small>
+          </span>
+        </a>
+      </div>
+
+      <nav class="sidebar-nav" id="nav" aria-label="Menú principal">
+        <a href="#inicio" data-nav="inicio"><i class="bi bi-house-door-fill"></i> Inicio</a>
+        <a href="#tienda" data-nav="tienda"><i class="bi bi-shop"></i> Tienda</a>
+        <a href="#dashboard" data-nav="dashboard" data-role="admin"><i class="bi bi-speedometer2"></i> Panel administrativo</a>
+
+        <div class="nav-dropdown" data-role="admin">
+          <button type="button" class="nav-dropdown-btn" aria-expanded="false" aria-haspopup="true">
+            <i class="bi bi-box-seam"></i> Gestión de inventario <i class="bi bi-chevron-down nav-caret"></i>
+          </button>
+          <div class="nav-dropdown-menu">
+            <div class="nav-group-label">GESTIÓN DE INVENTARIO</div>
+            <a href="#productos" data-nav="productos"><i class="bi bi-box-seam"></i> Productos</a>
+            <a href="#categorias" data-nav="categorias"><i class="bi bi-tags"></i> Categorías</a>
+            <a href="#almacenes" data-nav="almacenes"><i class="bi bi-houses"></i> Almacenes</a>
+            <a href="#proveedores" data-nav="proveedores"><i class="bi bi-truck"></i> Proveedores</a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown" data-role="admin">
+          <button type="button" class="nav-dropdown-btn" aria-expanded="false" aria-haspopup="true">
+            <i class="bi bi-arrow-left-right"></i> Operaciones <i class="bi bi-chevron-down nav-caret"></i>
+          </button>
+          <div class="nav-dropdown-menu">
+            <div class="nav-group-label">OPERACIONES</div>
+            <a href="#entradas" data-nav="entradas"><i class="bi bi-box-arrow-in-down"></i> Entradas</a>
+            <a href="#salidas" data-nav="salidas"><i class="bi bi-box-arrow-up-right"></i> Salidas</a>
+            <a href="#transferencias" data-nav="transferencias"><i class="bi bi-arrow-left-right"></i> Transferencias</a>
+            <a href="#kardex" data-nav="kardex"><i class="bi bi-journal-text"></i> Kardex</a>
+            <a href="#alertas" data-nav="alertas"><i class="bi bi-bell"></i> Alertas</a>
+            <a href="#reportes" data-nav="reportes"><i class="bi bi-bar-chart"></i> Reportes</a>
+          </div>
+        </div>
+
+        <div class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-expanded="false" aria-haspopup="true">
+            <i class="bi bi-journals"></i> Documentación <i class="bi bi-chevron-down nav-caret"></i>
+          </button>
+          <div class="nav-dropdown-menu">
+            <div class="nav-group-label">DOCUMENTACIÓN</div>
+            <a href="informe.html"><i class="bi bi-journals"></i> Informe académico</a>
+            <a href="informe.html#sec-12"><i class="bi bi-book"></i> Marco teórico</a>
+            <a href="informe.html#sec-15"><i class="bi bi-diagram-3"></i> Análisis estructurado</a>
+            <a href="informe.html#sec-18"><i class="bi bi-bullseye"></i> Orientado a objetos</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="topbar-actions">
+        <button class="auth-btn" id="auth-btn" type="button" title="Iniciar sesión o cambiar rango"><i class="bi bi-person-circle"></i> <span id="auth-label">Clienta</span></button>
+        <button class="sidebar-reset" id="reset-demo" type="button" data-role="admin" title="Restaurar demo"><i class="bi bi-arrow-counterclockwise"></i> <span>Restaurar demo</span></button>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar tema">🌙</button>
+        <button class="menu-toggle" id="toggle-menu" type="button" aria-label="Abrir o cerrar menú" aria-expanded="false"><i class="bi bi-list"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="site-main">
+    <main id="app" tabindex="-1"></main>
+    <footer>© 2026 BOLIVIAMAR S.R.L. · Demostración académica. Los datos se guardan únicamente en este navegador.</footer>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/back-navigation.js" defer></script>
+  <script src="assets/js/demo.js" defer></script>
+  <script src="assets/js/redesign.js" defer></script>
+  <script src="assets/js/section-guide.js" defer></script>
+</body>
+</html>
